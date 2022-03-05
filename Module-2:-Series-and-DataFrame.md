@@ -60,3 +60,37 @@ import pandas as pd
 
 ![pasted image 0](https://user-images.githubusercontent.com/65155038/156902783-1d3881b6-e61b-4c82-ade3-358199f62bde.png)
 
+# DataFrame
+## Learning Objectives
+- What is DataFrame?
+- Create a DataFrame
+## What is a DataFrame?
+- Two dimensional table
+- Made up of a collection of Series
+- Structured with labeled axes (rows and columns)
+
+A data frame looks like a table as shown in the image here:
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156902833-9a8a1fc4-8a98-4438-9390-91856df7ea65.png)
+
+## Create a DataFrame
+- You can create a DataFrame using a Python list or a NumPy array
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156902852-de7e7130-3af8-4a73-886a-1ef1faef341a.png)
+
+- Exercise: Try creating a dataframe using a NumPy array 
+- Don’t like python default index starting from ‘0’? Well, you can give your own column and row indexes
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156902877-450c94ce-5001-4a50-942e-32cd2acd8fa5.png)
+
+- You can create a dataframe using dictionary
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156902905-6351df86-f705-4e56-8004-6338e459e5bd.png)
+
+## A Column is a Series
+- A DataFrame is a collection of series.
+- A series is a column in a table or a dataframe.
+
+![pasted image 0](https://user-images.githubusercontent.com/65155038/156902927-2458da7f-b6a3-4aad-85da-746777136db7.png)
+
+There are 3 series in the given dataframe - ‘Regd. No’, ‘Names’ and ‘Marks%’
