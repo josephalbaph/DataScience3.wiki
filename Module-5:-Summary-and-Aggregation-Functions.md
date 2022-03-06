@@ -64,3 +64,16 @@ Don’t worry if you don’t know what does these terms in red box mean? You wil
 
 ![image](https://user-images.githubusercontent.com/65155038/156904656-a79a2c76-7cec-437f-a753-5d6195e606c0.png)
 
+# Aggregation Functions
+​
+- Well, we saw the use of __describe()__ method on a dataframe or a series which returned some information (i.e. the summary) about the data. 
+- We can also use the individual methods like __mean(), median(), unique()__ to get those information on a dataframe or a series.
+- Examples are shown below:
+
+![image](https://user-images.githubusercontent.com/65155038/156904712-856032ed-ccd1-4bb2-8819-c12883d140e0.png)
+
+- To see all the unique values and the number of times they are occuring in the dataset, we have a method called value_counts().
+
+![image](https://user-images.githubusercontent.com/65155038/156904723-85a570ed-60e3-4b6f-a788-1ec98624593b.png)
+
+- 'female' is occurring 502 times in gender column which we saw in the table returned using describe() method.
