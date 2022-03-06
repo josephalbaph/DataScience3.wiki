@@ -56,3 +56,36 @@ You will never want to go to each electronic item and assign a discount of 50% t
 
 ![image](https://user-images.githubusercontent.com/65155038/156904016-ad288273-8f30-4d28-9755-2e8f7c3d3b73.png)
 
+# Selecting
+## Attribute(Dot) Based Selection
+- We used shape attribute to know the shape of the dataframe. Do you recall this? If you don’t remember, follow the code below.
+
+![image](https://user-images.githubusercontent.com/65155038/156904245-7fcb2870-180c-439b-be8c-6eb44de6a6f1.png)
+
+- Similar to that, you can use a particular column name as an attribute to select a column.
+
+## Dictionary(Bracket) Based Selection
+- Do you recall getting a value from a dictionary using key? If you don’t remember, follow the code below.
+
+![image](https://user-images.githubusercontent.com/65155038/156904278-81c7f657-8de2-4966-aa97-ec1b7aa8311c.png)
+
+- Similarly you can use a column name to select a column from a dataframe. df[column_name]
+## Selecting Multiple Columns
+- While selecting multiple columns we use double square brackets [[]].
+
+![image](https://user-images.githubusercontent.com/65155038/156904301-fc090718-c2ea-4433-a977-f07038c30bcb.png)
+
+## Conditional Selection
+- Suppose you are interested to get data of ‘Jose’ from the given dataframe. 
+
+![image](https://user-images.githubusercontent.com/65155038/156904309-73fa0939-833f-45ce-8dac-4358015a5cc1.png)
+
+- We can make a condition using any conditional operators discussed in ‘Introduction to Python’ course. Let’s say we want the record where ‘Name’ is ‘Jose’. We can make condition here using == conditional operator
+
+- This will return a series of True/False values
+
+![image](https://user-images.githubusercontent.com/65155038/156904324-fb1f27d5-70ec-4520-9a27-0d4a20cfeeeb.png)
+
+- Get all the columns of the row that satisfies the condition. Here the condition is to get the rows where Name is ‘Jose’
+
+![image](https://user-images.githubusercontent.com/65155038/156904328-c9dc4379-c67e-4577-9b22-13e3b3a2126c.png)
