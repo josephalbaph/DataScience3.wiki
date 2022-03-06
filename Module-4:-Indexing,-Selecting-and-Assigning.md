@@ -89,3 +89,13 @@ You will never want to go to each electronic item and assign a discount of 50% t
 - Get all the columns of the row that satisfies the condition. Here the condition is to get the rows where Name is ‘Jose’
 
 ![image](https://user-images.githubusercontent.com/65155038/156904328-c9dc4379-c67e-4577-9b22-13e3b3a2126c.png)
+
+# Assigning
+- Assigning a data to a DataFrame is very easy. You can do this using one line of code as shown below.
+- Say you want all the entries in Names column to be ‘DPhi’
+
+![image](https://user-images.githubusercontent.com/65155038/156904357-0e9fca83-3434-4845-b48e-3635901e4fcc.png)
+
+- __Assigned ‘DPhi’ to all the Names__
+
+![image](https://user-images.githubusercontent.com/65155038/156904361-5aa7d4db-6a25-4994-a8dd-ea7649ad6e6d.png)
